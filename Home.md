@@ -1,1 +1,1 @@
-Welcome to the WALA wiki!
+Welcome to my fork of the Wala Wiki.
